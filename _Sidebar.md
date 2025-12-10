@@ -16,7 +16,7 @@
 <details open>
   <summary>Week 1</summary>
 
-  - [[Meeting-Week1-Day01|Day 01]]
+  - [[🗓️ Day 01 회의|Day 01]]
   - [[Meeting-Week1-Day02|Day 02]]
   - [[Meeting-Week1-Summary|Week 1 요약]]
 </details>
