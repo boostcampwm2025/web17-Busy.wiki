@@ -10,5 +10,5 @@ Welcome to the web17-boostcamp wiki!
 | GitHub | [seunghok22](https://github.com/seunghok22) | [yebinGold](https://github.com/yebinGold) | [myc0603](https://github.com/myc0603) | [Jae-Hyuk-Jang](https://github.com/Jae-Hyuk-Jang) |
 
 
-## week 01 progress 
+## 🚀 week 01 progress 
 <img width="866" height="541" alt="image" src="https://github.com/user-attachments/assets/15133357-930c-42bf-b293-8d97909f484a" />
