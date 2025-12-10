@@ -1,7 +1,7 @@
 # 🗓️ Week 01 · Day 01 회의 요약
 
 > [!NOTE]
-Meeting: Week 01 · Day 01 Kickoff
+> Meeting: Week 01 · Day 01 Kickoff
 > 
 > 
 > **Date:** 2025-12-08
@@ -15,8 +15,9 @@ Meeting: Week 01 · Day 01 Kickoff
 
 ## 1️⃣ 회의 개요
 
-> [!SUMMARY]
-이번 회의는 팀이 어떤 분위기와 가치로 프로젝트를 진행할지를 맞추고,
+> [!NOTE]
+>
+> 이번 회의는 팀이 어떤 분위기와 가치로 프로젝트를 진행할지를 맞추고,
 > 
 > 
 > 각자의 **개인 목표 / 강점 / 약점 / 지향하는 서비스 가치**를 공유하는 킥오프 미팅이었다.
@@ -144,7 +145,7 @@ Meeting: Week 01 · Day 01 Kickoff
 
 ### 🔄 대응 방향
 
-> [!NOTE]
+> [!IMPORTANT]
 리스크를 줄이기 위해 Day 01에서 합의한 운영 원칙들
 > 
 - 회의 때 **말하기 편한 분위기 유지**, 질문을 환영하는 문화 만들기
@@ -156,7 +157,7 @@ Meeting: Week 01 · Day 01 Kickoff
 
 ## 6️⃣ Values (우리가 만들고 싶은 서비스 가치)
 
-> [!QUOTE]
+>  [!IMPORTANT]
 “내가 실제로 쓰고 싶고,
 > 
 > 
@@ -177,7 +178,7 @@ Meeting: Week 01 · Day 01 Kickoff
 
 ## 7️⃣ 오늘 회의에서 정해진 방향 & 액션 아이템
 
-> [!CHECK]
+>  [!CHECK]
 Day 01에서 합의한 운영 원칙과 다음 Step 정리
 > 
 
