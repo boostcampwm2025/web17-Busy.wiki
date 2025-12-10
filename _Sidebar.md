@@ -1,4 +1,3 @@
-
 ### 🏠 [[Home|HOME]]
 
 ### 👥 팀원 소개
@@ -13,15 +12,24 @@
   - [[Commit-Convention|커밋 메시지 규칙]]
 
 ### 📝 회의록
-  - Week 1
-    - [[Meeting-Week1-Day01|Day 01]]
-    - [[Meeting-Week1-Day02|Day 02]]
-    - [[Meeting-Week1-Summary|Week 1 요약]]
-  - Week 2
-    - [[Meeting-Week2-Day01|Day 01]]
-    - [[Meeting-Week2-Day02|Day 02]]
-    - [[Meeting-Week2-Summary|Week 2 요약]]
-  - [[Meeting-Archive|전체 회의록 모음]]
+
+<details open>
+  <summary>Week 1</summary>
+
+  - [[Meeting-Week1-Day01|Day 01]]
+  - [[Meeting-Week1-Day02|Day 02]]
+  - [[Meeting-Week1-Summary|Week 1 요약]]
+</details>
+
+<details>
+  <summary>Week 2</summary>
+
+  - [[Meeting-Week2-Day01|Day 01]]
+  - [[Meeting-Week2-Day02|Day 02]]
+  - [[Meeting-Week2-Summary|Week 2 요약]]
+</details>
+
+- [[Meeting-Archive|전체 회의록 모음]]
 
 ### 🧩 기능 / 설계 문서
   - [[Requirements|요구사항 정리]]
@@ -42,3 +50,4 @@
   - [팀 노션]()
   - [디자인(Figma 등)]()
   - [기타 레퍼런스]()
+
