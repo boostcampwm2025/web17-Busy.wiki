@@ -8,3 +8,7 @@ Welcome to the web17-boostcamp wiki!
 | Avatar | <img src="https://github.com/seunghok22.png" width="120"/> | <img src="https://github.com/yebinGold.png" width="120"/> | <img src="https://github.com/myc0603.png" width="120"/> | <img src="https://github.com/Jae-Hyuk-Jang.png" width="120"/> |
 | 이름&nbsp;/&nbsp;영문 | **J048&nbsp;김승호**<br/>Seung-Ho Kim | **J055&nbsp;김예빈**<br/>Ye-Bin Kim | **J100&nbsp;문예찬**<br/>Ye-Chan Moon | **J237&nbsp;장재혁**<br/>Jae-Hyuk Jang |
 | GitHub | [seunghok22](https://github.com/seunghok22) | [yebinGold](https://github.com/yebinGold) | [myc0603](https://github.com/myc0603) | [Jae-Hyuk-Jang](https://github.com/Jae-Hyuk-Jang) |
+
+
+## week 01 progress 
+<img width="1266" height="781" alt="image" src="https://github.com/user-attachments/assets/15133357-930c-42bf-b293-8d97909f484a" />
