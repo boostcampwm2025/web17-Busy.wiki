@@ -11,4 +11,4 @@ Welcome to the web17-boostcamp wiki!
 
 
 ## 🚀 week 01 progress 
-<img width="1265" height="781" alt="image" src="https://github.com/user-attachments/assets/e9bbc96e-74dd-4f70-93ea-a73441cf728f" />
+<img width="1265" height="581" alt="image" src="https://github.com/user-attachments/assets/e9bbc96e-74dd-4f70-93ea-a73441cf728f" />
