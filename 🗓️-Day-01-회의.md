@@ -1,8 +1,11 @@
 
 > [!NOTE]
 > Meeting: Week 01 · Day 01 Kickoff
+>
 > **Date:** 2025-12-08
+>
 > **Topic:** 팀 목표/개인 목표/강·약점 공유 및 서비스 방향성 정렬
+>
 > **Attendees:** 장재혁, 문예찬, 김예빈, 김성호
 > 
 
