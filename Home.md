@@ -14,5 +14,5 @@ Welcome to the web17-boostcamp wiki!
 <img width="1265" height="581" alt="image" src="https://github.com/user-attachments/assets/e9bbc96e-74dd-4f70-93ea-a73441cf728f" />
 
 ## 🚀 week 02 plan
-<img width="1266" height="781" alt="image" src="https://github.com/user-attachments/assets/26324858-1e99-4013-9840-04ebbc1e65e6" />
+<img width="1266" height="581" alt="image" src="https://github.com/user-attachments/assets/26324858-1e99-4013-9840-04ebbc1e65e6" />
 
