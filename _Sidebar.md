@@ -50,7 +50,6 @@
 
 ### 📒 외부 링크
   - [![NOTION](https://img.shields.io/badge/NOTION-111111?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/Web17-2c34d1a0b228806988edf6157532956b?source=copy_link)
-  - [![NOTION](https://img.shields.io/badge/NOTION-111111?style=for-the-badge&logo=notion&logoColor=white)](NOTION_LINK)
   - [![FIGMA](https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](FIGMA_LINK)
   - [![FIGJAM](https://img.shields.io/badge/FIGJAM-A259FF?style=for-the-badge&logo=figma&logoColor=white)](FIGJAM_LINK)
 
