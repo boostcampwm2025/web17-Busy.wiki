@@ -5,6 +5,8 @@
   - [[Roles-and-Stacks|역할 / 담당 영역]]
   - [[Contact|연락처 / 커뮤니케이션 채널]]
 
+### 🧠 학습 정리
+
 ### 📚 Ground Rule
   - [[Team-Rules|팀 규칙]]
   - [[Workflow|브랜치 전략 / Git Flow]]
