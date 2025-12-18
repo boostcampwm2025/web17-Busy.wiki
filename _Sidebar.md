@@ -37,9 +37,10 @@
 
 ### 🧩 기능 / 설계 문서
   - [[Requirements|요구사항 정리]]
+  - [[UI-UX|UI / UX 기획]]
+  - [[DB 설계| DB 설계]]
   - [[Architecture|아키텍처 / ERD]]
   - [[API-Design|API 설계]]
-  - [[UI-UX|UI / UX 기획]]
 
 ### 🔧 개발 가이드
   - [[Local-Setup|로컬 환경 세팅 방법]]
