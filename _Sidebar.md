@@ -31,6 +31,7 @@
 - [[Meeting-Archive|전체 회의록 모음]]
 
 ### 🧩 기능 / 설계 문서
+  - [[Tech Stack|기술 스택]]
   - [[Requirements|요구사항 정리]]
   - [[UI-UX|UI / UX 기획]]
   - [[DB 설계| DB 설계]]
