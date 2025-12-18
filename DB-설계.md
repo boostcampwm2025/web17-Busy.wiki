@@ -1,6 +1,6 @@
 ## 1. ERD 다이어그램 
 
-<img width="948" height="1056" alt="image" src="https://github.com/user-attachments/assets/f6395b2d-69c8-4357-8983-c493cbbe0483" />
+<img width="948" height="950" alt="image" src="https://github.com/user-attachments/assets/f6395b2d-69c8-4357-8983-c493cbbe0483" />
 
 
 ## 2. TABLE 설계 
