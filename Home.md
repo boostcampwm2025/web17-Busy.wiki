@@ -11,7 +11,72 @@ Welcome to the web17-boostcamp wiki!
 | GitHub | [seunghok22](https://github.com/seunghok22) | [yebinGold](https://github.com/yebinGold) | [myc0603](https://github.com/myc0603) | [Jae-Hyuk-Jang](https://github.com/Jae-Hyuk-Jang) |
 
 
+## 기술 스택
+### 📂 **프로젝트 관리**
 
+:github: **Github**
+
+:notion: **Notion**
+
+:slack: **Slack**
+
+:git: **Github project**
+
+### ⚙️ 프로젝트 기본 환경 설정
+
+:prettier: **Prettier**
+
+:eslint: **EsLint**
+
+**Husky (Git Hooks)**
+
+[](https://img.shields.io/badge/Turborepo-black?style=for-the-badge&logo=turborepo&logoColor=white)
+
+### Frontend
+
+[](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+
+:react: **React**
+
+:typescript: **Typescript**
+
+:vite: **Vite**
+
+:tailwindcss: **TailwindCSS**
+
+**:zustand: Zustand**
+
+### Frontend Test
+
+:vitest: **Vitest**
+
+### Backend
+
+:nestjs: **NestJS**
+
+:typescript: **Typescript**
+
+**:typeorm: TypeORM**
+
+### Backend Test
+
+:jest: **Jest**
+
+### Infra
+
+**:naver-cloud-platform: NCP**
+
+**:docker: Docker**
+
+### **CI / CD**
+
+**:github_actions: Github Actions Runner**
+
+### Data
+
+**:mysql2: Mysql**
+
+**📦 Redis**
 ### 🚀 week 01 progress 
 <img width="1265" height="581" alt="image" src="https://github.com/user-attachments/assets/e9bbc96e-74dd-4f70-93ea-a73441cf728f" />
 
