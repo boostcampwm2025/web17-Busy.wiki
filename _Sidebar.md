@@ -1,6 +1,6 @@
-#### 🏠 [[Home|HOME]]
-#### 👥 [[Team-Members|팀원 소개]]
-#### 🧠 [[학습 정리|학습 정리]]
+### 🏠 [[Home|HOME]]
+### 👥 [[Team-Members|팀원 소개]]
+### 🧠 [[학습 정리|학습 정리]]
 
 ### 📚 Ground Rule
   - [[Team-Rules|팀 규칙]]
