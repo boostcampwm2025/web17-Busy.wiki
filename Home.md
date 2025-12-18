@@ -1,5 +1,5 @@
 Welcome to the web17-boostcamp wiki!
-
+프로토타입 배포: http://49.50.139.78/
 
 ## 🌟 Team Members
 
