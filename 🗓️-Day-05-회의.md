@@ -40,4 +40,4 @@ API 설계 등 산출물
 
 데모 대본 및 질의응답 준비
 
-<img width="1266" height="781" alt="image" src="https://github.com/user-attachments/assets/97f3c539-38a5-4b06-a369-d16b1aa7d226" />
+<img width="1266" height="581" alt="image" src="https://github.com/user-attachments/assets/97f3c539-38a5-4b06-a369-d16b1aa7d226" />
