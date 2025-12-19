@@ -1,8 +1,8 @@
-### 🏠 [[Home|HOME]]
-### 👥 [[Team-Members|팀원 소개]]
+### 🏠 [[홈|HOME]]
+### 👥 [[팀원 소개|팀원 소개]]
 ### 🧠 [[학습 정리|학습 정리]]
 
-### 📚 Ground Rule
+### 📚 그라운드 룰
   - [[Team-Rules|팀 규칙]]
   - [[Workflow|브랜치 전략 / Git Flow]]
   - [[Coding-Convention|코딩 컨벤션]]
