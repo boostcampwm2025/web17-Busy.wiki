@@ -4,17 +4,7 @@
 ### 📚 [[그라운드 룰|그라운드 룰]]
 ### 📝 [[회의록|회의록]]
 ### 🧩 [[기능 / 설계 문서|기능 / 설계 문서]]
-  - [[Tech Stack|기술 스택]]
-  - [[Requirements|요구사항 정리]]
-  - [[UI-UX|UI / UX 기획]]
-  - [[DB 설계| DB 설계]]
-  - [[Architecture|아키텍처 / ERD]]
-  - [[API-Design|API 설계]]
-
-### 🔧 개발 가이드
-  - [[Local-Setup|로컬 환경 세팅 방법]]
-  - [[Deployment|배포 방법 / 서버 정보]]
-  - [[Troubleshooting|자주 발생한 이슈 정리]]
+### 🔧 [[개발 가이드|개발 가이드]]
 
 ### ✅ 회고 / 회상
   - [[Weekly-Retrospective|주간 회고]]
