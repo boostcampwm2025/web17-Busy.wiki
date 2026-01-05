@@ -7,7 +7,7 @@
 | GitHub | [seunghok22](https://github.com/seunghok22) | [yebinGold](https://github.com/yebinGold) | [myc0603](https://github.com/myc0603) | [Jae-Hyuk-Jang](https://github.com/Jae-Hyuk-Jang) |
 
 
-## 기술 스택
+## 🧰 기술 스택
 
 | Category | Stack |
 |---|---|
