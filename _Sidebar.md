@@ -5,10 +5,7 @@
 ### 📝 [[회의록|회의록]]
 ### 🧩 [[기능 / 설계 문서|기능 / 설계 문서]]
 ### 🔧 [[개발 가이드|개발 가이드]]
-
-### ✅ 회고 / 회상
-  - [[Weekly-Retrospective|주간 회고]]
-  - [[Final-Retrospective|프로젝트 최종 회고]]
+### ✅ [[회고 / 회상|회고 / 회상]]
 
 ### 📒 외부 링크
   - [![NOTION](https://img.shields.io/badge/NOTION-111111?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/Web17-2c34d1a0b228806988edf6157532956b?source=copy_link)
