@@ -2,29 +2,8 @@
 ### 👥 [[팀원 소개|팀원 소개]]
 ### 🧠 [[학습 정리|학습 정리]]
 ### 📚 [[그라운드 룰|그라운드 룰]]
-
-
 ### 📝 [[회의록|회의록]]
 
-<details open>
-  <summary>Week 1</summary>
-
-  - [[Meeting-Week1-Day01|🗓️ Day 01 회의]]
-  - [[Meeting-Week1-Day02|🗓️ Day 02 회의]]
-  - [[Meeting-Week1-Day03|🗓️ Day 03 회의]]
-  - [[Meeting-Week1-Day04|🗓️ Day 04 회의]]
-  - [[Meeting-Week1-Summary|Week 1 요약]]
-</details>
-
-<details>
-  <summary>Week 2</summary>
-
-  - [[Meeting-Week2-Day01|🗓️ Day 05 회의]]
-  - [[Meeting-Week2-Day02|🗓️ Day 06 회의]]
-  - [[Meeting-Week2-Summary|Week 2 요약]]
-</details>
-
-- [[Meeting-Archive|전체 회의록 모음]]
 
 ### 🧩 기능 / 설계 문서
   - [[Tech Stack|기술 스택]]
