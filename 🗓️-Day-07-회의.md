@@ -41,7 +41,7 @@
 
 🧩 **VIBR 핵심 도메인 ERD**
 
-<img width="948" height="1056" alt="image" src="https://github.com/user-attachments/assets/e4d9f8b1-1e48-4bc9-9389-ae7d0543a40d" />
+<img width="788" height="856" alt="image" src="https://github.com/user-attachments/assets/e4d9f8b1-1e48-4bc9-9389-ae7d0543a40d" />
 
 ---
 
