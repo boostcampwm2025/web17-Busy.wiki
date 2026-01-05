@@ -67,11 +67,15 @@
     - `apps/api` 추가, `packages/shared` 생성(공통 DTO/enum/provider/type)
     - 담당: 장재혁(초안 구조/가이드 정리)
 
+---
+
 📌 **결정 사항(Decision)**
 
 - Week 1 데모는 **“로그인→검색→재생→(작성)→DB 확인”** 으로 고정한다.
 - Spotify 로그인은 **PKCE 기반 OAuth2 + Callback 검증(state 포함)** 을 사용하고, 로그인 완료 시 `deviceId`까지 확보하는 것을 목표로 한다.
 - 모노레포는 **apps(web/api) + packages(shared/ui)** 중심으로 확장하며, FE/BE 공통 계약을 `packages/shared`에 둔다.
+
+---
 
 🧪 **검증 포인트(Week 1)**
 
@@ -79,6 +83,8 @@
 - 검색 디바운스가 과도한 호출을 막고, 로딩/결과없음/에러 상태가 분기되는가
 - 전역 플레이어가 페이지 이동에도 상태를 유지하는가(재생 지속성)
 - music/post 레코드가 **중복 없이** 저장되는가(upsert 기준 확인)
+
+---
 
 🧭 **VIBR 프로젝트 디렉터리 구성**
 
