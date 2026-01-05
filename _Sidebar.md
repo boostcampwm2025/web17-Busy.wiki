@@ -1,16 +1,8 @@
 ### 🏠 [[홈|HOME]]
 ### 👥 [[팀원 소개|팀원 소개]]
 ### 🧠 [[학습 정리|학습 정리]]
-
 ### 📚 [[그라운드 룰|그라운드 룰]]
-  - [[Team-Rules|팀 규칙]]
-  - [[Workflow|브랜치 전략 / Git Flow]]
-  - [[Coding-Convention|코딩 컨벤션]]
-  - [[Commit-Convention|커밋 메시지 규칙]]
-  - [[Review-Rule|리뷰 규칙]]
-  - [[PR-Rule|PR 작성 규칙]] 
-  - [[Issue-Rule|이슈 작성 규칙]]
-  - [[Monorepo-Structure|Monorepo 구조]]
+
 
 ### 📝 회의록
 
