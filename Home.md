@@ -1,7 +1,3 @@
-Welcome to the web17-boostcamp wiki!
-
-프로토타입 배포: http://49.50.139.78/
-
 ## 🌟 Team Members
 
 | 구분 | J048 김승호 | J055 김예빈 | J100 문예찬 | J237 장재혁 |
