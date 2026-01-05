@@ -4,7 +4,7 @@
 ### 📚 [[그라운드 룰|그라운드 룰]]
 
 
-### 📝 회의록
+### 📝 [[회의록|회의록]]
 
 <details open>
   <summary>Week 1</summary>
