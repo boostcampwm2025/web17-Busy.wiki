@@ -94,4 +94,6 @@ VIBR는 이 과정을 한 화면에서 연결합니다.
 | 🚀 CI / CD | <img src="https://img.shields.io/badge/Github%20Actions%20Runner-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" /> |
 |🗄️ Data | <img src="https://img.shields.io/badge/Mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" /> |
 
+☁️ NCP 인프라 아키텍처 설계도
 
+<img width="934" height="688" alt="image" src="https://github.com/user-attachments/assets/8225ba82-1afa-402d-996e-51cc7a99013d" />
