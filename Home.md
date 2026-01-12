@@ -72,7 +72,7 @@ VIBR는 **“링크 공유”로 끝나던 음악 추천을, 한 화면에서 �
 
 ## 🧰 기술 스택
 
-<img width="604" height="660" alt="image" src="https://github.com/user-attachments/assets/95fb4712-014d-4053-b858-6da9b4716d84" />
+<img width="604" height="660" alt="image" src="https://github.com/user-attachments/assets/1bc480fa-ce3a-412f-9284-d0514d8e1cd8" />
 
 ## ☁️ NCP 인프라 아키텍처 설계도
 
