@@ -20,25 +20,24 @@
   <img width="700" height="140" alt="image" src="https://github.com/user-attachments/assets/616bed8c-e431-47ef-a6bb-032efe714663" />
 </p>
 
----
 
 <p align="center">
   <img width="700" height="306" alt="image" src="https://github.com/user-attachments/assets/0c4ef71c-d73d-4b98-bf1e-bd72ef267840" />
 </p>
 
----
+
 
 <p align="center">
   <img width="700" height="332" alt="image" src="https://github.com/user-attachments/assets/fc94ab60-e342-4b60-9305-5f4c0d745bee" />
 </p>
 
----
+
 
 <p align="center">
   <img width="700" height="328" alt="image" src="https://github.com/user-attachments/assets/9615306d-ce61-487b-b5ea-47efd3c8f6a2" />
 </p>
 
----
+
 
 ## 🌟 Team Members
 
@@ -81,7 +80,7 @@
   </tr>
 </table>
 
----
+
 
 ## 🧰 기술 스택
 
@@ -89,7 +88,7 @@
   <img width="604" height="660" alt="image" src="https://github.com/user-attachments/assets/1bc480fa-ce3a-412f-9284-d0514d8e1cd8" />
 </p>
 
----
+
 
 ## ☁️ NCP 인프라 아키텍처 설계도
 
