@@ -14,7 +14,6 @@
   <img src="https://img.shields.io/badge/전역%20플레이어%20지속성-3CD1A3?style=for-the-badge&labelColor=0B0B10" />
 </p>
 
----
 
 <p align="center">
   <img width="700" height="140" alt="image" src="https://github.com/user-attachments/assets/616bed8c-e431-47ef-a6bb-032efe714663" />
