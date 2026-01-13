@@ -1,17 +1,11 @@
 
 ![mark](https://github.com/user-attachments/assets/036ded5a-2876-42ef-81e0-f8db5a291d26)
 
-<p align="center">
-  <b>VIBE + RESONANCE</b><br/>
-  <sub>알고리즘의 편향에서 벗어난 <b>사람(Human) 기반</b> 소셜 뮤직 큐레이션 플랫폼</sub>
-</p>
+## 🎧 What is VIBR
+* ✨ **VIBE + 🌀 RESONANCE**
+* 🤝 알고리즘의 편향에서 벗어난 <b>사람(Human) 기반</b> 소셜 뮤직 큐레이션 플랫폼
+* 🔁 “링크 공유”로 끝나던 추천을 **한 화면의 흐름**으로 연결합니다: **추천 → 바로 듣기 → 반응 → 저장 → 사람을 통해 재발견**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/사람%20기반%20큐레이션-8A2BE2?style=for-the-badge&labelColor=0B0B10" />
-  <img src="https://img.shields.io/badge/비주얼%20피드-4C6EF5?style=for-the-badge&labelColor=0B0B10" />
-  <img src="https://img.shields.io/badge/음악%20아이덴티티-2DE2E6?style=for-the-badge&labelColor=0B0B10" />
-  <img src="https://img.shields.io/badge/전역%20플레이어%20지속성-3CD1A3?style=for-the-badge&labelColor=0B0B10" />
-</p>
 
 ## 🌌 Why VIBR
 * 🫠 **링크 공유의 단절**: 추천이 “보내기→이탈→망각”으로 끝나 반응과 맥락이 남지 않습니다.
