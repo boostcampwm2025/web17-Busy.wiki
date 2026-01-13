@@ -16,46 +16,19 @@
 
 ---
 
-## 🎧 VIBR는 무엇인가요?
-
-VIBR는 **“링크 공유”로 끝나던 음악 추천을, 한 화면에서 이어지는 “흐름”으로 바꾸는 서비스**입니다.
-
-> **추천 → 바로 듣기 → 반응 → (내 취향으로) 축적 → 사람을 통해 재발견**
+<img width="700" height="140" alt="image" src="https://github.com/user-attachments/assets/616bed8c-e431-47ef-a6bb-032efe714663" />
 
 ---
 
-## 🧩 Why Now? (우리가 풀려는 문제)
-
-### 🌀 알고리즘 피로도
-스트리밍 추천은 장르 유사성 중심으로 ‘필터 버블’을 만들고, 유저는 뻔한 추천에 지쳐 **새로운 음악을 능동적으로 발견(Digging)하고 싶어합니다.**
-
-### 🫧 휘발되는 공유
-링크 공유는 **휘발성이 강하고 아카이빙이 어렵습니다.**  
-“내가 이 음악을 발굴했다”는 **음악적 정체성** 을 표현하기엔 텍스트 링크만으로는 부족합니다.
+<img width="700" height="306" alt="image" src="https://github.com/user-attachments/assets/0c4ef71c-d73d-4b98-bf1e-bd72ef267840" />
 
 ---
 
-## 💡 Our Solution (VIBR의 해법)
-
-- 🖼️ **Visualized Feed**
-   - 앨범 커버를 강조한 **카드형 피드 UI**로 탐색 몰입과 시각적 만족을 극대화합니다.
-
-- 🎭 **Music Identity**
-   - 추천이 프로필과 피드에 쌓이며, **나의 음악적 색깔이 ‘브랜딩’** 됩니다.
-
-- 🤝 **Human Curation**
-   - 알고리즘이 아닌, **사람과 관계 기반의 신뢰도 높은 추천**을 지향합니다.
+<img width="700" height="332" alt="image" src="https://github.com/user-attachments/assets/fc94ab60-e342-4b60-9305-5f4c0d745bee" />
 
 ---
 
-## ✅ Key Values (제품 원칙)
-
-- ⚡ **즉각적인 상호작용**
-  - 카드형 UI + 퀵 액션으로 **재생/좋아요 같은 행동이 바로 이어집니다.**
-- 🔁 **끊김 없는 청취 경험**
-  - 페이지를 이동해도 재생이 유지되는 **전역 플레이어(Persistence)** 를 중심으로 설계합니다.
-- 🚀 **빠른 UX**
-  - 좋아요/팔로우 등은 **Optimistic UI**로 “누르는 즉시” 반응하는 경험을 제공합니다.
+<img width="700" height="328" alt="image" src="https://github.com/user-attachments/assets/9615306d-ce61-487b-b5ea-47efd3c8f6a2" />
 
 ---
 
@@ -75,3 +48,5 @@ VIBR는 **“링크 공유”로 끝나던 음악 추천을, 한 화면에서 �
 ## ☁️ NCP 인프라 아키텍처 설계도
 
 <img width="934" height="688" alt="image" src="https://github.com/user-attachments/assets/8225ba82-1afa-402d-996e-51cc7a99013d" />
+
+
