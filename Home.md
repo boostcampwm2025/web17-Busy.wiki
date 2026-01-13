@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=VIBR&fontSize=70&color=gradient&animation=twinkling" />
-</p>
+
+![mark](https://github.com/user-attachments/assets/036ded5a-2876-42ef-81e0-f8db5a291d26)
 
 <p align="center">
   <b>VIBE + RESONANCE</b><br/>
@@ -14,27 +13,12 @@
   <img src="https://img.shields.io/badge/전역%20플레이어%20지속성-3CD1A3?style=for-the-badge&labelColor=0B0B10" />
 </p>
 
+## 🌌 Why VIBR
+* 🫠 **링크 공유의 단절**: 추천이 “보내기→이탈→망각”으로 끝나 반응과 맥락이 남지 않습니다.
+* 🌀 **알고리즘 피로**: 유사 장르 중심 추천은 필터 버블을 만들고, 새 음악은 결국 사용자가 직접 디깅해야 합니다.
+* 🎭 **정체성/기록의 부재**: 내가 어떤 음악을 듣는 사람인지, 무엇을 추천했는지 **축적·아카이빙**될 공간이 부족합니다.
+* 🎯 그래서 VIBR는 음악 추천을 **링크가 아닌 ‘흐름’**으로 바꿉니다: **추천 → 바로 듣기 → 반응 → 저장 → 사람을 통해 재발견**
 
-<p align="center">
-  <img width="700" height="140" alt="image" src="https://github.com/user-attachments/assets/616bed8c-e431-47ef-a6bb-032efe714663" />
-</p>
-
-
-<p align="center">
-  <img width="700" height="306" alt="image" src="https://github.com/user-attachments/assets/0c4ef71c-d73d-4b98-bf1e-bd72ef267840" />
-</p>
-
-
-
-<p align="center">
-  <img width="700" height="332" alt="image" src="https://github.com/user-attachments/assets/fc94ab60-e342-4b60-9305-5f4c0d745bee" />
-</p>
-
-
-
-<p align="center">
-  <img width="700" height="328" alt="image" src="https://github.com/user-attachments/assets/9615306d-ce61-487b-b5ea-47efd3c8f6a2" />
-</p>
 
 ## 🌃 Features
 * 🤝 **사람 기반 큐레이션**: 알고리즘 유사도보다 **팔로우/프로필**을 통해 음악을 발견합니다.
@@ -104,6 +88,5 @@
 <p align="center">
   <img width="934" height="688" alt="image" src="https://github.com/user-attachments/assets/8225ba82-1afa-402d-996e-51cc7a99013d" />
 </p>
-
 
 
