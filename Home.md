@@ -9,9 +9,6 @@
 | 이름&nbsp;/&nbsp;영문 |           **J048&nbsp;김승호**<br/>Seung-Ho Kim            |            **J055&nbsp;김예빈**<br/>Ye-Bin Kim            |          **J100&nbsp;문예찬**<br/>Ye-Chan Moon          |            **J237&nbsp;장재혁**<br/>Jae-Hyuk Jang             |
 |        GitHub         |        [seunghok22](https://github.com/seunghok22)         |         [yebinGold](https://github.com/yebinGold)         |          [myc0603](https://github.com/myc0603)          |       [Jae-Hyuk-Jang](https://github.com/Jae-Hyuk-Jang)       |
 
-## 🧰 기술 스택
-
-<img width="604" height="660" alt="image" src="https://github.com/user-attachments/assets/1bc480fa-ce3a-412f-9284-d0514d8e1cd8" />
 
 ## ☁️ NCP 인프라 아키텍처 설계도
 
