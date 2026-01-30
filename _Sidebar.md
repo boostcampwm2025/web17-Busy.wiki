@@ -1,7 +1,5 @@
 ### 🏠 [[홈|HOME]]
 
-### 👥 [[팀원 소개|팀원 소개]]
-
 ### 🧠 [[학습 정리|학습 정리]]
 
 ### 📚 [[그라운드 룰|그라운드 룰]]
@@ -20,7 +18,7 @@
 - [5주차 데모 발표 자료](https://vibr-demo-week5.netlify.app/)
 - [6주차 데모 발표 자료](https://vibr-demo-week6.netlify.app/)
 
-### 협업 공간
+### 👥 협업 공간
 
 - [![NOTION](https://img.shields.io/badge/NOTION-111111?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/Web17-2c34d1a0b228806988edf6157532956b?source=copy_link)
 
