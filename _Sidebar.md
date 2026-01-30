@@ -10,8 +10,6 @@
 
 ### 🔧 [[개발 가이드|개발 가이드]]
 
-### ✅ [[회고 / 회상|회고 / 회상]]
-
 ### 📁 발표자료
 - [3주차 데모 발표 자료](https://vibr-demo-week3.netlify.app/)
 - [4주차 데모 발표 자료](https://vibr-demo-week4.netlify.app/)
