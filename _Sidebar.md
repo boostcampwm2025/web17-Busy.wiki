@@ -14,12 +14,19 @@
 
 ### ✅ [[회고 / 회상|회고 / 회상]]
 
+### 🗣️ 발표자료
+- [3주차 데모 발표 자료](https://vibr-demo-week3.netlify.app/)
+- [4주차 데모 발표 자료](https://vibr-demo-week4.netlify.app/)
+- [5주차 데모 발표 자료](https://vibr-demo-week5.netlify.app/)
+- [6주차 데모 발표 자료](https://vibr-demo-week6.netlify.app/)
 
-[![NOTION](https://img.shields.io/badge/NOTION-111111?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/Web17-2c34d1a0b228806988edf6157532956b?source=copy_link)
+### 협업 공간
 
-[![FIGMA](https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/board/LtksoHBdQQhDSe2W8K2kam/web17_%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&t=TLf8pTGXzLotl463-1)
+- [![NOTION](https://img.shields.io/badge/NOTION-111111?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/Web17-2c34d1a0b228806988edf6157532956b?source=copy_link)
 
-[![FIGJAM](https://img.shields.io/badge/FIGJAM-A259FF?style=for-the-badge&logo=figma&logoColor=white)](FIGJAM_LINK)
+- [![FIGMA](https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/board/LtksoHBdQQhDSe2W8K2kam/web17_%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&t=TLf8pTGXzLotl463-1)
+
+- [![FIGJAM](https://img.shields.io/badge/FIGJAM-A259FF?style=for-the-badge&logo=figma&logoColor=white)](FIGJAM_LINK)
 
 
 
