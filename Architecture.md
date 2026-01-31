@@ -123,8 +123,8 @@ apps/web/src/components/post/
 > 데이터가 단순히 저장되는 것이 아니라, 서비스의 상황에 맞춰 가공되고 흐르는 과정을 설계했습니다.
 
 1. Event Ingestion (발생): 
-  - BE: 유저가 LikeController를 통해 좋아요를 누르면 MySQL에 즉시 반영됨과 동시에 LikeStreamLogInterceptor가 Redis Stream으로 이벤트를 발행합니다.
-  - FE: 유저가 접속시 로그를 저장하는 큐를 생성하고 주기적으로 API요청이 이뤄지지 않는 로그를 서버로 전송해 Redis Stream에 이벤트를 발행합니다.
+    - BE: 유저가 LikeController를 통해 좋아요를 누르면 MySQL에 즉시 반영됨과 동시에 LikeStreamLogInterceptor가 Redis Stream으로 이벤트를 발행합니다.
+    - FE: 유저가 접속시 로그를 저장하는 큐를 생성하고 주기적으로 API요청이 이뤄지지 않는 로그를 서버로 전송해 Redis Stream에 이벤트를 발행합니다.
 2. Asynchronous Processing (가공): 메인 서버의 응답 속도에 영향을 주지 않도록, 별도의 컨슈머가 Redis Stream을 구독하여 Neo4j에 관계 데이터를 동기화합니다.
 3. Intelligent Serving (제공): FeedService는 추천이 필요할 때 Neo4j에서 계산된 유저 목록을 기반으로 MySQL에서 최종 게시글 데이터를 추출하여 사용자에게 전달합니다.
 
