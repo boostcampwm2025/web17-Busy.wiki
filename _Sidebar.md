@@ -10,7 +10,7 @@
 ### 🔧 [[설계문서|설계문서]]
 - [[ERD | ERD]]
 - [[ API 명세서 | API 명세서]]
-- Architecture
+- [[ Architecture | Architecture ]]
 
 ### 🔧 [[배포 / 인프라| 배포 / 인프라]]
 
