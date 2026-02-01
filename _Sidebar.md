@@ -2,6 +2,7 @@
 
 ### 💡 서비스 기획
 - [[서비스 기획서|서비스 기획서]]
+- [시니어 기획 피드백 문서](https://www.notion.so/2ca4d1a0b22880fabfb7fa95161a2537?source=copy_link)
 
 ### 📝 [[회의록|회의록]]
 
