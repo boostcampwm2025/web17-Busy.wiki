@@ -1,3 +1,22 @@
+1. [Tech Stack (기술 스택)](#tech-stack-기술-스택)
+    - [Frontend](#frontend)
+    - [Backend & Data](#backend--data)
+    - [Common](#common)
+    - [Environment](#environment)
+    - [Infrastructure](#infrastructure)
+2. [System Architecture (시스템 아키텍처)](#system-architecture-시스템-아키텍처)
+    - [프로젝트 구조 (Project Structure)](#프로젝트-구조-project-structure)
+    - [데이터 아키텍처 (Data Architecture)](#데이터-아키텍처-data-architecture)
+        - [MySQL](#mysql-main-relational-db)
+        - [Redis](#redis-caching--streaming-log)
+        - [Neo4j](#neo4j-graph-db---추천-엔진)
+        - [데이터 파이프라인 아키텍처](#데이터-파이프라인-아키텍처)
+3. [Key Modules & API Flow (주요 모듈 및 흐름)](#key-modules--api-flow-주요-모듈-및-흐름)
+    - [음악 데이터 일관성 관리 (Music Flow)](#음악-데이터-일관성-관리-music-flow)
+    - [실시간 인기글 집계 흐름 (Trending Flow)](#실시간-인기글-집계-흐름-trending-flow)
+    - [로그 기반 관계 수집 및 추천 엔진](#로그-기반-관계-수집-및-추천-엔진-graph-relationship-flow)
+    - [맞춤형 컨텐츠 필터링 및 서빙 흐름](#맞춤형-컨텐츠-필터링-및-서빙-흐름-algorithm-serving-flow)
+
 # Tech Stack (기술 스택)
 
 ### Frontend
