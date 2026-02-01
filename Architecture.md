@@ -1,3 +1,7 @@
+<details>
+<summary>📚 <strong>목차 보기 (Click to Expand)</strong></summary>
+<br>
+
 1. [Tech Stack (기술 스택)](#tech-stack-기술-스택)
     - [Frontend](#frontend)
     - [Backend & Data](#backend--data)
@@ -16,6 +20,8 @@
     - [실시간 인기글 집계 흐름 (Trending Flow)](#실시간-인기글-집계-흐름-trending-flow)
     - [로그 기반 관계 수집 및 추천 엔진](#로그-기반-관계-수집-및-추천-엔진-graph-relationship-flow)
     - [맞춤형 컨텐츠 필터링 및 서빙 흐름](#맞춤형-컨텐츠-필터링-및-서빙-흐름-algorithm-serving-flow)
+</details>
+
 
 # Tech Stack (기술 스택)
 
