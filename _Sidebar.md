@@ -9,9 +9,9 @@
 ### 🧩 [[ 기능 | 기능 ]]
 
 ### 🔧 설계문서
+- [[ Architecture | Architecture ]]
 - [[ERD | ERD]]
 - [[ API 명세서 | API 명세서]]
-- [[ Architecture | Architecture ]]
 
 ### 🔧 [[배포 / 인프라| 배포 / 인프라]]
 
