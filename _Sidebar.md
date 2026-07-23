@@ -18,6 +18,10 @@
 
 ### 🔧 [[트러블슈팅 / 완성도|트러블슈팅 및 완성도]]
 
+### [[ADR | ADR]]
+
+### [[Bug Reports | Bug Reports]]
+
 ### 📁 발표자료
 - [3주차 데모 발표 자료](https://vibr-demo-week3.netlify.app/)
 - [4주차 데모 발표 자료](https://vibr-demo-week4.netlify.app/)
