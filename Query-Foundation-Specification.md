@@ -1,5 +1,3 @@
-# Query Foundation Specification
-
 ## 목적
 
 이 문서는 `apps/web`의 TanStack Query 기반 서버 상태 관리 명세다.
