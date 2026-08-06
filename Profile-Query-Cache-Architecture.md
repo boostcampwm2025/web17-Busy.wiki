@@ -3,8 +3,6 @@
 
 이 문서는 프로필 화면의 서버 상태 관리 구조를 설명한다.
 
-팀원이 다음 코드를 읽을 때 source of truth와 cache 갱신 정책을 빠르게 파악할 수 있도록 돕는다.
-
 - `apps/web/src/components/profile/ProfileView.tsx`
 - `apps/web/src/components/profile/ProfileInfo/ProfileInfo.tsx`
 - `apps/web/src/components/profile/ProfileInfo/ProfileActionButton.tsx`
