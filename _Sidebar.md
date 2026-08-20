@@ -22,7 +22,7 @@
 
 ### [[Bug Reports | Bug Reports]]
 
-### [[Specification | Specification]]
+### [[Specification & Architecture | Specification & Architecture]]
 
 ### [[Performance | Performance]]
 
