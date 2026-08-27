@@ -1,5 +1,3 @@
-# Post Components Architecture
-
 ## 목적
 
 이 문서는 `components/post`가 어떤 계층으로 나뉘어 있고, 새 화면을 추가하거나 기존 것을 고칠 때
