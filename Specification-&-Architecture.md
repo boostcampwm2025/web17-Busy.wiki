@@ -5,3 +5,4 @@ Technical Specification & Architecture
 - [[Profile Query Cache Architecture | Profile Query Cache Architecture]]
 - [[Infinite Scroll Hook Architecture | Infinite Scroll Hook Architecture]]
 - [[Post Components Architecture | Post Components Architecture]]
+- [[Search Components Architecture | Search Components Architecture]]
