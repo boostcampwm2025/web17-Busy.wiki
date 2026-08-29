@@ -6,76 +6,82 @@
 관련 코드:
 
 - `apps/web/src/components/player/`
+- `apps/web/src/components/layout/MobileBottomSheet.tsx`
 - `apps/web/src/hooks/player/use-full-player.ts`
 - `apps/web/src/hooks/player/use-queue-navigation.ts`
+- `apps/web/src/hooks/player/use-current-music-actions.ts`
 - `apps/web/src/stores/usePlayerStore.ts`
 - `apps/web/ARCHITECTURE.md`
 
 ## 핵심 결론
 
-`components/player`엔 진입점이 **둘**이다 — `post`/`search`와 다른 점이다.
+`components/player`의 실제 클라이언트 진입점은 **하나**, `ResizableRightPanel`이다
+(`app/layout.tsx`가 항상 마운트. 데스크탑에선 우측 패널, 모바일에선 하단 미니바 + 필요할 때
+전체화면/바텀시트).
 
-1. `ResizableRightPanel` — `app/layout.tsx`가 항상 마운트. 데스크탑에선 우측 패널, 모바일에선
-   하단 미니바.
-2. `MobileNowPlaylistModal` — `ModalContainer`가 `MODAL_TYPES.MOBILE_QUEUE`일 때만 마운트하는
-   모바일 바텀시트.
+원래는 진입점이 둘이었다 — `MobileNowPlaylistModal`이 `ModalContainer`를 통해 앱 전역
+`useModalStore`로 열리는 두 번째 모바일 바텀시트였다. 저장소에 이미 같은 역할을 하는 공용
+`components/layout/MobileBottomSheet.tsx`(검색 드로어가 사용 중)가 있다는 걸 뒤늦게 발견해
+`MobileNowPlaylistModal`을 통째로 없앴다 — `MiniPlayerBar`가 큐 시트 열림 상태를 로컬로 소유하고
+그 공용 컴포넌트를 재사용한다(자세한 배경은
+`coverage/local-notes/architecture/player-components-restructure-analysis.md`의 "후속 1" 참고).
 
-두 진입점 모두 재생 상태를 `usePlayerStore`(zustand, provider 없는 전역 스토어)에서 직접
+모든 컨테이너가 재생 상태를 `usePlayerStore`(zustand, provider 없는 전역 스토어)에서 직접
 구독한다. `RightPanel`이 store를 읽어 자식에게 그대로 내려주던 props는 전부 없앴다 — 컨테이너는
 구독하고, `memo()`된 프레젠테이션 리프만 props를 받는다.
 
 | 파일 | 책임 |
 | --- | --- |
-| `ResizableRightPanel.tsx` | 진입점 1. 데스크탑 리사이즈 + 모바일 폭 고정, `RightPanel`을 감쌈 |
+| `ResizableRightPanel.tsx` | 유일한 진입점. 데스크탑 리사이즈 + 모바일 폭 고정, `RightPanel`을 감쌈 |
 | `RightPanel.tsx` | 조립 루트. `useFullPlayer` 소유, `MiniPlayerBar`/`NowPlaying`/`QueueList`를 렌더 |
-| `MiniPlayerBar.tsx` | 모바일 하단 바. store + `use-queue-navigation` 직접 구독 |
+| `MiniPlayerBar.tsx` | 모바일 하단 바. store + `use-queue-navigation` + `use-current-music-actions` 직접 구독. 큐 시트 열림 상태도 로컬로 소유(`useState`) |
 | `SeekBar.tsx` / `VolumeControl.tsx` | 여러 폴더가 쓰는 프레젠테이션 리프 |
-| `QueueReorderControls.tsx` | `QueueItem`/`MobileQueueRow`가 공유하는 순서 변경 버튼 쌍 |
-| `NowPlaying/NowPlaying.tsx` | 현재 곡 카드. store 직접 구독, 0 props |
+| `QueueReorderControls.tsx` | 순서 변경 버튼 쌍. 지금은 `QueueItem`이 유일한 소비자 (아래 절 참고) |
+| `NowPlaying/NowPlaying.tsx` | 현재 곡 카드. store + `use-current-music-actions` 직접 구독, 0 props |
 | `NowPlaying/partials/*` | 커버·메타·진행바·컨트롤 — 대부분 `memo()`된 프레젠테이션 리프 |
-| `QueueList/QueueList.tsx` | 데스크탑/전체화면 큐 목록. store 직접 구독, 0 props |
-| `QueueList/QueueItem.tsx` | 큐 행(데스크탑). 드래그 상태만 props로 받음 |
-| `QueueList/QueueToolbar.tsx` | 보관함 추가/글쓰기/전체 비우기 |
-| `MobileNowPlaylistModal/MobileNowPlaylistModal.tsx` | 진입점 2. 모바일 바텀시트 |
-| `MobileNowPlaylistModal/partials/MobileQueueRow.tsx` | 큐 행(모바일). `QueueItem`과 별개 구현 |
+| `QueueList/QueueList.tsx` | 큐 목록. store 직접 구독. `shouldShowHeading?`(기본 `true`)만 받음 — 데스크탑 패널과 모바일 바텀시트 양쪽에서 재사용됨 |
+| `QueueList/QueueItem.tsx` | 큐 행. 드래그 상태만 props로 받음 |
+| `QueueList/QueueToolbar.tsx` | 보관함 추가/글쓰기/전체 비우기. `shouldShowHeading?`만 받음 |
 
 ## 폴더 구조
 
 ```
 components/player/
-  ResizableRightPanel.tsx    ('use client') app/layout.tsx가 직접 mount
+  ResizableRightPanel.tsx    ('use client') app/layout.tsx가 직접 mount — 유일한 진입점
   RightPanel.tsx              조립 루트, useFullPlayer 소유
-  MiniPlayerBar.tsx           모바일 하단 바 (1 prop: onOpenFullPlayer)
+  MiniPlayerBar.tsx           모바일 하단 바. 큐 시트 열림 상태(useState)도 소유
   SeekBar.tsx
   VolumeControl.tsx
-  QueueReorderControls.tsx    QueueItem / MobileQueueRow 공용
+  QueueReorderControls.tsx    순서 변경 버튼 (현재 소비자: QueueItem 하나)
 
   NowPlaying/
-    NowPlaying.tsx             0 props, store 직접 구독
+    NowPlaying.tsx             0 props, store + use-current-music-actions 직접 구독
     partials/
-      PlaybackProvider.tsx      youtube/itunes 재생 상태 Context (usePlayback을 감쌈)
+      PlaybackProvider.tsx      youtube/itunes 재생 상태 Context (use-playback을 감쌈)
       NowPlayingCoverPlayback.tsx   memo, props
       NowPlayingMetaActions.tsx     memo, props
       NowPlayingProgressTick.tsx    memo, props
       NowPlayingControlsStatic.tsx  memo, 0 props(store + use-queue-navigation 직접 구독)
 
   QueueList/
-    QueueList.tsx              0 props
+    QueueList.tsx              shouldShowHeading?만 받음. 데스크탑 패널 + 모바일 바텀시트 공용
     QueueItem.tsx               music/index/isLast/isDragOver/dragProps만 props
-    QueueToolbar.tsx            0 props
+    QueueToolbar.tsx            shouldShowHeading?만 받음
 
-  MobileNowPlaylistModal/
-    MobileNowPlaylistModal.tsx  ('use client') ModalContainer가 MOBILE_QUEUE일 때 mount
-    partials/
-      MobileQueueRow.tsx         music/index/isLast만 props
+components/layout/
+  MobileBottomSheet.tsx       ('use client') 공용 바텀시트. 검색 드로어 + 모바일 큐가 공유
 
 hooks/player/
-  use-full-player.ts       전체화면 열림 상태 + 4가지 닫기 경로(뒤로가기/ESC/리사이즈/스와이프)
-  use-queue-navigation.ts    이전/다음 가능 여부 + 재생 컨트롤 (MiniPlayerBar·NowPlayingControlsStatic 공유)
-  usePlayback.ts            provider(itunes/youtube) 어댑터 선택 — 구조 정리는 #451 범위
+  use-full-player.ts             전체화면 열림 상태 + 5가지 닫기 경로(X 버튼/뒤로가기/ESC/리사이즈/스와이프)
+  use-queue-navigation.ts        이전/다음 가능 여부 + 재생 컨트롤 (MiniPlayerBar·NowPlayingControlsStatic 공유)
+  use-current-music-actions.ts   로그인·곡 확인 가드 + post()/save() (MiniPlayerBar·NowPlaying 공유)
+  use-playback.ts               provider(itunes/youtube) 어댑터 선택
+  playback-policy.ts            itunes/youtube가 공유하는 순수 정책 함수
+  itunes/  youtube/             각 provider 어댑터 (구조는 #451에서 정리 완료 — 자세한 내용은
+                                 이 문서 범위 밖. 전용 문서는 아직 없음)
 ```
 
-## Mermaid: 두 진입점
+## Mermaid: 진입점과 큐가 뜨는 두 자리
 
 ```mermaid
 flowchart TD
@@ -83,16 +89,20 @@ flowchart TD
   Resizable --> RightPanel
   RightPanel --> FullPlayer["useFullPlayer()"]
   RightPanel --> MiniPlayerBar
-  RightPanel --> NowPlaying
-  RightPanel --> QueueList
+  RightPanel -->|"전체화면/데스크탑 패널"| NowPlaying
+  RightPanel -->|"전체화면/데스크탑 패널"| QueueListDesktop["QueueList"]
 
-  ModalContainer["ModalContainer.tsx ('use client')"] -->|"modalType === MOBILE_QUEUE"| MobileModal["MobileNowPlaylistModal"]
-  MobileModal --> MobileQueueRow
+  MiniPlayerBar -->|"로컬 useState(isQueueOpen)"| Sheet["MobileBottomSheet"]
+  Sheet -->|"shouldShowHeading=false"| QueueListMobile["QueueList (재사용)"]
 
-  QueueList --> QueueItem
+  QueueListDesktop --> QueueItem
+  QueueListMobile --> QueueItem
   QueueItem --> ReorderControls["QueueReorderControls"]
-  MobileQueueRow --> ReorderControls
 ```
+
+`QueueList`는 컴포넌트 자체가 두 번 마운트된다 — 데스크탑 패널/전체화면에서 한 번, 모바일
+바텀시트 안에서 한 번. `MobileQueueRow` 같은 별도 구현은 없다. `ModalContainer`는 이제
+`components/player`와 무관하다(`MODAL_TYPES.MOBILE_QUEUE`가 삭제됨).
 
 ## 변경 전 구조: 배럴 순환 + 컨테이너가 전부 소유
 
@@ -126,13 +136,17 @@ flowchart TD
   Store --> QueueList
   Store --> QueueToolbar
   Store --> QueueItem
-  Store --> MobileNowPlaylistModal
-  Store --> MobileQueueRow
+  Store --> QueueReorderControls
 
   NavHook["use-queue-navigation()"]
   Store --> NavHook
   NavHook --> MiniPlayerBar
   NavHook --> NowPlayingControlsStatic
+
+  MusicActionsHook["use-current-music-actions()"]
+  Store --> MusicActionsHook
+  MusicActionsHook --> MiniPlayerBar
+  MusicActionsHook --> NowPlaying
 
   NowPlaying --> NowPlayingControlsStatic
   Store --> NowPlayingControlsStatic
@@ -140,8 +154,8 @@ flowchart TD
 
 `RightPanel`은 이제 `usePlayerStore`를 한 번도 구독하지 않는다 — `useFullPlayer()`로 전체화면
 UI 상태만 갖고, `<MiniPlayerBar onOpenFullPlayer={fullPlayer.open} />` 하나만 prop을 받는다.
-나머지 컨테이너(`NowPlaying`, `QueueList`, `QueueToolbar`, `MobileNowPlaylistModal`)는 0 props로
-store를 직접 구독한다.
+`NowPlaying`, `QueueList`, `QueueToolbar`는 store를 직접 구독한다(`QueueList`/`QueueToolbar`는
+`shouldShowHeading?` 하나만 예외로 받는다 — 이건 store 값이 아니라 순수 레이아웃 옵션).
 
 ## props를 줄인 기준 — "컨테이너는 구독, memo 리프는 props"
 
@@ -176,24 +190,25 @@ flowchart LR
 이 기준은 `playlist/PlaylistDetailModal`의 `Header`가 `usePlaylistDetailQuery`를 직접 구독하는
 전례(props 12개 대신 같은 query key로 중복 요청 없이 직접 구독)를 그대로 따른 것이다.
 
-## `QueueItem`과 `MobileQueueRow` — 왜 통합하지 않았나
+## 모바일 큐는 별도 컴포넌트가 아니라 `QueueList` 재사용
 
-두 컴포넌트는 같은 데이터(큐의 음악 하나)를 그리지만 다른 화면이다. `QueueItem`은 데스크탑
-우측 패널/전체화면(`QueueList`)에서, `MobileQueueRow`는 모바일 바텀시트(`MobileNowPlaylistModal`)에서
-쓰인다. 드래그 재정렬(`QueueItem`만) · `TickerText` 마퀴 애니메이션(`QueueItem`만) ·
-단순 `truncate`(`MobileQueueRow`만) 처럼 어포던스 자체가 다르다.
+한때 모바일 바텀시트(`MobileNowPlaylistModal`)가 `QueueItem`의 열화 복제본인 `MobileQueueRow`를
+따로 갖고 있었다 — 드래그 재정렬·마퀴 텍스트·보관함 추가·글쓰기가 없는, 데스크탑판의 부분집합.
+`MobileNowPlaylistModal`을 없애면서(위 "핵심 결론" 참고) 그 중복도 같이 사라졌다. 지금은 모바일도
+`<QueueList shouldShowHeading={false} />`를 그대로 마운트한다 — 화면(데스크탑 패널 vs 모바일
+시트)은 다르지만 그릴 내용은 완전히 같으니, 다른 컴포넌트를 새로 만들 이유가 없었다.
 
-다만 위/아래 순서 변경 버튼 쌍은 두 컴포넌트에서 클래스명까지 바이트 단위로 같았다 — 이 부분만
-`QueueReorderControls`(`index`, `isLast` 두 props만 받고 `moveUp`/`moveDown`은 직접 구독)로
-공용화했다. 계기는 버그였다: disabled 버튼의 `enabled:hover` 수정이 처음엔 `QueueItem`에만
-적용되고 `MobileQueueRow`(당시 인라인)엔 안 됐다 — 같은 코드가 두 곳에 있으면 한쪽만 고쳐지고
-갈라질 수 있다는 걸 실제로 겪었다. `IconButton`/`ReorderControls`(playlist 쪽)를 안 합친 것과
-같은 판단 기준(어포던스가 다르면 안 합침)이되, "완전히 동일한 조각"은 예외로 뺐다.
+`QueueReorderControls`(순서 변경 버튼 쌍)는 그 이전에 이미 분리돼 있었다 — `QueueItem`과
+`MobileQueueRow`의 위/아래 버튼이 클래스명까지 바이트 단위로 같았는데, disabled 버튼의
+`enabled:hover` 수정이 한쪽에만 적용되고 다른 쪽엔 안 됐던 버그가 계기였다. `MobileQueueRow`가
+사라진 지금은 소비자가 `QueueItem` 하나뿐이라 당장은 "한 곳에서만 쓰는 분리된 컴포넌트"가
+됐다. 그래도 남겨뒀다 — 애초에 분리한 이유(같은 마크업이 두 곳에 있으면 한쪽만 고쳐지고
+갈라진다)가 여전히 유효하고, 합쳐서 얻는 이득(파일 하나 줄임)보다 다시 갈라질 때의 위험이 크다고
+판단했다.
 
 ```mermaid
 flowchart TD
-  QueueItem["QueueItem (드래그, 마퀴)"] --> Reorder["QueueReorderControls"]
-  MobileQueueRow["MobileQueueRow (단순 truncate)"] --> Reorder
+  QueueItem --> Reorder["QueueReorderControls (현재 유일한 소비자)"]
   Reorder --> Store["usePlayerStore.moveUp / moveDown"]
 ```
 
@@ -241,21 +256,22 @@ const handleTouchMove = (e: TouchEvent<HTMLElement>) => {
 
 ## `'use client'` 경계
 
-`components/player`의 실제 클라이언트 경계는 둘뿐이다.
+`components/player`의 실제 클라이언트 경계는 `ResizableRightPanel` 하나뿐이다.
 
 ```mermaid
 flowchart LR
   Layout["app/layout.tsx (server)"] --> Resizable["ResizableRightPanel ('use client')"]
-  ModalContainer["ModalContainer.tsx ('use client', 이미 다른 이유로 경계)"] -.lazy 아님, 조건부 렌더.-> MobileModal["MobileNowPlaylistModal"]
+  Resizable --> Rest["RightPanel 이하 전부 ('use client' 없음)"]
+  Rest -.MobileBottomSheet만 별도 경계.-> Sheet["components/layout/MobileBottomSheet.tsx ('use client')"]
 ```
 
 `ResizableRightPanel`은 `app/layout.tsx`(서버 컴포넌트)가 직접 import하는 최상위 클라이언트
-진입점이다. `MobileNowPlaylistModal`은 `ModalContainer.tsx`(이미 `'use client'`)가
-`modalType === MODAL_TYPES.MOBILE_QUEUE`일 때 렌더하므로, 그 아래에 있는 한 지시어가 필요 없다.
-그 경계 아래 파일(`RightPanel`, `MiniPlayerBar`, `NowPlaying/*`, `QueueList/*`,
-`MobileNowPlaylistModal/partials/*`, `SeekBar`, `VolumeControl`, `QueueReorderControls`)은 전부
-`'use client'`를 갖지 않는다. `post`/`search`에서 정립한 기준("서버 컴포넌트가 직접 import하는
-파일에만 붙인다")과 동일하고, `next build`로 검증했다.
+진입점이다. 그 아래 파일(`RightPanel`, `MiniPlayerBar`, `NowPlaying/*`, `QueueList/*`, `SeekBar`,
+`VolumeControl`, `QueueReorderControls`)은 전부 `'use client'`를 갖지 않는다 —
+`ResizableRightPanel` 하나가 이미 경계이기 때문이다. `MobileBottomSheet`(`components/layout/`)는
+그 자체로 `'use client'`가 붙어 있지만, `components/player`의 경계가 아니라 자기 폴더 몫이라
+`components/player`가 새로 지시어를 붙일 이유는 없다. `post`/`search`에서 정립한 기준("서버
+컴포넌트가 직접 import하는 파일에만 붙인다")과 동일하고, `next build`로 검증했다.
 
 ## 새 화면을 추가할 때
 
@@ -264,11 +280,17 @@ flowchart LR
 2. `memo()`를 붙인 프레젠테이션 리프에 새 데이터가 필요하면, store를 직접 구독하게 할지
    props로 받게 할지는 "이 컴포넌트가 잦은 리렌더(tick 등)를 피하려고 memo된 것인가"로
    판단한다. 맞다면 props를 유지한다.
-3. `QueueItem`/`MobileQueueRow`처럼 화면(진입점)이 다른 두 곳에 비슷한 행이 필요하면, 어포던스가
-   다르면 각자 만들고 완전히 동일한 조각(버튼 쌍 등)만 공용 컴포넌트로 뺀다 — 절반만 같은 걸
-   억지로 합치면 variant prop이 두 화면의 요구를 한 컴포넌트에 얽는다.
-4. `'use client'`는 `ResizableRightPanel`/`MobileNowPlaylistModal` 같은 최상위 진입점에만 붙인다.
-   새 진입점(예: 데스크탑에서도 별도 모달로 큐를 띄우는 경우)을 만들 때만 그 파일에 붙인다.
-5. `hooks/player`의 itunes/youtube 어댑터(`usePlayback`, `useItunesHook`, `youtube/*`)는 구조
-   정리가 `#451`로 예정돼 있다 — 지금은 그대로 두고 새 provider를 추가해야 한다면 기존 두
-   어댑터의 인터페이스(`Playback` 타입)만 맞춘다.
+3. 화면(데스크탑 패널 vs 모바일 시트)이 다르다고 컴포넌트를 새로 만들지 않는다 — 그릴 내용이
+   같으면 `QueueList`처럼 `shouldShowHeading?` 같은 최소한의 레이아웃 옵션만 추가해 재사용한다.
+   정말로 어포던스 자체가 다를 때만(예: 드래그 재정렬이 한쪽에만 필요) 따로 만들고, 그중
+   완전히 동일한 조각(버튼 쌍 등)만 `QueueReorderControls`처럼 공용 컴포넌트로 뺀다.
+4. `'use client'`는 `ResizableRightPanel` 같은 최상위 진입점에만 붙인다. 새 진입점(예: 데스크탑에도
+   별도 모달로 큐를 띄우는 경우)을 만들 때만 그 파일에 붙인다. 모바일 전용 UI가 필요하면 새
+   진입점을 만들기 전에 `components/layout/MobileBottomSheet.tsx`처럼 이미 있는 공용 컴포넌트로
+   되는지부터 확인한다.
+5. `hooks/player`의 itunes/youtube 어댑터(`use-playback`, `itunes/*`, `youtube/*`)는 `#451`에서
+   구조를 정리했다 — 두 provider가 대칭 구조(`use-itunes-element`/`use-itunes-sync`/
+   `use-itunes-progress` ↔ `use-youtube-player`/`use-youtube-sync`/`use-youtube-progress`)이고
+   공통 정책은 `playback-policy.ts`에 있다. 새 provider를 추가한다면 이 구조와 `Playback` 타입을
+   맞춘다. 자세한 내용은 `components/player` 범위 밖이라 이 문서엔 안 담았다 — 전용 문서는 아직 없음.
+
