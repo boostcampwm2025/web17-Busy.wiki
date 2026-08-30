@@ -11,3 +11,4 @@
 - [[Post Components Architecture | Post Components Architecture]]
 - [[Search Components Architecture | Search Components Architecture]]
 - [[Player Components Architecture | Player Components Architecture]]
+- [[Player Hooks Architecture | Player Hooks Architecture]]
