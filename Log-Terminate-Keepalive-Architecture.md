@@ -74,8 +74,7 @@ flowchart TD
   한계라는 뜻이다.
 - 남은 방법은 실제 OS 키 입력(`xdotool`)으로 진짜 탭을 닫는 것뿐이었으나, 시도 중 테스트
   환경(WSLg)의 GPU 프로세스가 멈춰 시스템 전체가 정지했다. 더 파고들지 않고 이 방향을
-  접었다 — 자세한 경위는 `coverage/local-notes/decisions/decision-log.md`
-  `2026-09-04 - #441 keepalive` 항목 참고.
+  접었다
 
 결론적으로 로컬에서는 "keepalive가 있을 때 없을 때보다 나은가"의 근사조차 만들 신뢰할 방법이
 없다. `e2e/log-terminate-keepalive-measurement.spec.ts`가 재는 건 `page.close()` 기준
